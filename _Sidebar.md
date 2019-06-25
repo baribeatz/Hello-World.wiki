@@ -1,5 +1,4 @@
 
-***
-#**quick access**
-# 
-***
+# clone nativescript-app-templates monorepo locally git clone git@github.com:NativeScript/nativescript-app-templates.git # create app template from local source (all templates are in the 'packages' subfolder of the monorepo) tns create my-blank-ng --template nativescript-app-templates/packages/template-blank-ng
+
+
